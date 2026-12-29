@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kacyteq_hue.sirb",
+        "sha256_cert_fingerprints": ["93:02:25:7A:4D:6C:56:C2:68:EE:45:80:81:02:D7:35:08:07:7E:33:2C:9D:48:C5:92:FD:A1:5D:1C:C1:15:D8"]
+      }
+    }]
